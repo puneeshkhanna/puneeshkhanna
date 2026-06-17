@@ -17,7 +17,7 @@
 
 ### 🧰 Focus areas
 
-`Pre-training` · `SFT` · `RL (GRPO · DAPO · PPO · DPO)` · `Long-context training` · `TP / PP / DP / FSDP` · `Context & sequence parallelism` 
+`Pre-training` · `SFT` · `RL (GRPO · DAPO · DPO)` · `Reasoning & test-time scaling` · `Synthetic data generation` · `Long-context training` · `TP / PP / DP / FSDP` · `Context & sequence parallelism`
 
 ### 📚 Selected publications
 
