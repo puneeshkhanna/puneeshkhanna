@@ -23,6 +23,7 @@
 
 | Year | Title | Link |
 |------|-------|------|
+| 2026 | **Harbor Adapters and Harbor-Index**: Infrastructure and a Curated Meta-Dataset for Large-Scale Agentic Evaluation | [arXiv](https://arxiv.org/pdf/2609.04298) |
 | 2026 | **Falcon-H1R**: Pushing the Reasoning Frontiers with a Hybrid Model for Efficient Test-Time Scaling | [arXiv](https://arxiv.org/abs/2601.02346) |
 | 2026 | **Falcon-H1-Tiny**: A Series of Extremely Small, Yet Powerful Language Models | [HF Blog](https://huggingface.co/spaces/tiiuae/tiny-h1-blogpost) |
 | 2025 | **Falcon-H1**: A Family of Hybrid-Head Language Models Redefining Efficiency and Performance | [arXiv](https://arxiv.org/abs/2507.22448) |
